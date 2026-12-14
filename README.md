@@ -55,6 +55,17 @@ python scripts/train_box_refiner.py cache --weights weights/trained/yolo26n_p2p3
 python scripts/train_box_refiner.py fit --cache runs/refiner_patches --output runs/fitted_heads
 ```
 
+## Baseline and ablation weights
+
+[Release v1.0](https://github.com/SKLEC1/TGR/releases/tag/v1.0) provides the trained detectors for the seven external baselines and the three architecture controls. TGR shares the detector with the two-grid control. To download the missing weights and check the local files, run:
+
+```bash
+python scripts/download_controls.py
+python scripts/download_controls.py --check-only
+```
+
+For a subset, use `--models yolo26n yolo26n_p2`. The download script verifies SHA-256 and leaves existing files in place. In `checkpoints.json`, `sha256` identifies the release file and `original_sha256` records the training artifact. The YOLO metadata uses relative paths. Faster R-CNN and RT-DETR include their inference state dictionaries. Tensor values were checked against each selected checkpoint. The release does not provide training-resume files for those two models.
+
 ## Ablations and timing
 
 With the trained four-scale parent (`--model-id yolo26n_p2`), `predict --prune` accepts `p2`, `p2p3` and `p2p3p4` for the shared-weight comparisons. Use the validation split for this analysis. [The method notes](docs/METHOD.md) document the independently trained architecture controls.

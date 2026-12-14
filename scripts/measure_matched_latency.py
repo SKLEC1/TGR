@@ -21,7 +21,7 @@ def measure(args):
     model_id = TWO_GRID if args.model == REFINED else args.model
     entry, weight = checkpoint(model_id)
     digest = sha256(weight)
-    if digest != entry['sha256']:
+    if digest not in {entry['sha256'], entry.get('original_sha256')}:
         raise ValueError(f'Unexpected checkpoint for {args.model}')
     pipe = make_pipeline(model_id, weight)
     infer = pipe.infer

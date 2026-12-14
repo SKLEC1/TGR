@@ -76,6 +76,17 @@ python scripts/reproduce.py evaluate --coco-gt data/processed/coco_gt_v1/instanc
 
 `evaluate` 不选择阈值，同时输出共同0.3点与提供的验证锁定点。阈值必须来自验证集；`checkpoints.json` 的值仅适用于已锁定的原权重。重新训练的模型应先在验证集通过 `src/evaluation/evaluate_coco_predictions.py --select-threshold` 选择F1点，再锁定测试设置。主检测AP使用maxDets=1000；计数不另截断为1000。
 
+## 基线与消融权重
+
+[版本 v1.0](https://github.com/SKLEC1/TGR/releases/tag/v1.0) 包含七种外部基线和三个结构对照的已训练检测器。TGR 与双网格对照共用检测器。运行以下命令可下载缺失的权重并按 SHA-256 校验已有文件。
+
+```bash
+python scripts/download_controls.py
+python scripts/download_controls.py --check-only
+```
+
+如只需指定模型，可添加 `--models yolo26n yolo26n_p2`。`checkpoints.json` 的 `sha256` 对应发布文件，`original_sha256` 对应训练时选中的原始检查点。YOLO 检查点使用相对路径，Faster R-CNN 和 RT-DETR 提供实际评测所用的推理状态字典，省去优化器状态。所有用于推理的张量均与原始文件逐项核对。
+
 ## 推理结构消融与测速
 
 ```bash

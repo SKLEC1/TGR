@@ -260,7 +260,7 @@
   {
     "path": "scripts/measure_matched_latency.py",
     "original_sha256": "d2949669a5451b35cdc4cc699541b72d46cc087e03cb6a831d8de14e20ec128b",
-    "release_sha256": "cf1e123bd0d1013ddec0b9d3554cf82ecda859fcb6b8524ae8ac951bc4aac1b3",
+    "release_sha256": "c9d7f31067159021ca15416464ef3529678071ac8256aeb0153519ddd56c62fe",
     "modified_for_portability": true
   },
   {

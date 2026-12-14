@@ -2,8 +2,9 @@
   {
     "model_id": "yolov8n",
     "file": "weights/trained/yolov8n.pt",
-    "sha256": "46fb50402ce27c0028bfc7842f6a7f325857c2a4c7bae1ead1b3fb62c1112b2a",
-    "validation_threshold": 0.325
+    "sha256": "a8061e0a2393263aa86ffe9ba6af0826c5e94788a605ec21c7fe97e5da54f124",
+    "validation_threshold": 0.325,
+    "original_sha256": "46fb50402ce27c0028bfc7842f6a7f325857c2a4c7bae1ead1b3fb62c1112b2a"
   },
   {
     "model_id": "yolo11n",
@@ -22,8 +23,9 @@
   {
     "model_id": "yolo26s",
     "file": "weights/trained/yolo26s.pt",
-    "sha256": "628b7495118177755e48795be260b6c5c30fad44f7740a2af63210380eb8b9d5",
-    "validation_threshold": 0.38
+    "sha256": "65bbaf804ff05d10c6b2f795d98eea377cfd28e1fd60b239ba5f1402c54d75ca",
+    "validation_threshold": 0.38,
+    "original_sha256": "628b7495118177755e48795be260b6c5c30fad44f7740a2af63210380eb8b9d5"
   },
   {
     "model_id": "yolo26n_p2",
@@ -35,20 +37,23 @@
   {
     "model_id": "yolov5n_v7",
     "file": "weights/trained/yolov5n_v7.pt",
-    "sha256": "adc0b8f1edb110bb28a7ba1edad21b73ad7ece1bae6571539e5ff3f7c86c8572",
-    "validation_threshold": 0.42
+    "sha256": "4016c3a33897fdb3a1312f3aaacff7f15b7aaed35bca75859e105e865201bd34",
+    "validation_threshold": 0.42,
+    "original_sha256": "adc0b8f1edb110bb28a7ba1edad21b73ad7ece1bae6571539e5ff3f7c86c8572"
   },
   {
     "model_id": "fasterrcnn_mobilenet_v3_fpn",
     "file": "weights/trained/fasterrcnn_mobilenet_v3_fpn.pt",
-    "sha256": "29d242dfc302cd9b498e9801c47b43432775b5354a3f7e5b85b0362f63a489f6",
-    "validation_threshold": 0.51
+    "sha256": "8355e2f45e8a680706fa023ede82f9097875f2e25ee55106e149c11b4ab11326",
+    "validation_threshold": 0.51,
+    "original_sha256": "29d242dfc302cd9b498e9801c47b43432775b5354a3f7e5b85b0362f63a489f6"
   },
   {
     "model_id": "rtdetr_r18",
     "file": "weights/trained/rtdetr_r18.pth",
-    "sha256": "5a149460256b6fc555f74ff1ff79c45d04c063a27d2292103e8c09bbe9b945ed",
-    "validation_threshold": 0.58
+    "sha256": "65b46b5fbc941214e8a53e55254b47ec012db069443160e336cde6170ff86bd1",
+    "validation_threshold": 0.58,
+    "original_sha256": "5a149460256b6fc555f74ff1ff79c45d04c063a27d2292103e8c09bbe9b945ed"
   },
   {
     "model_id": "yolo26n_p2p3_context",
