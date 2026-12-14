@@ -1,0 +1,9 @@
+__include__:
+  - rtdetr_r18_cassava.yaml
+
+# Replace the screening-only milestone 1000 for the declared finite horizon.
+epoches: 60
+lr_scheduler:
+  type: MultiStepLR
+  milestones: [40, 54]
+  gamma: 0.1

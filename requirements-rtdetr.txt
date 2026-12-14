@@ -1,0 +1,7 @@
+# First install torch==2.0.1+cu118 torchvision==0.15.2+cu118 from PyTorch cu118 index.
+numpy==1.26.4
+pycocotools==2.0.11
+PyYAML==6.0.2
+scipy==1.15.3
+opencv-python-headless==4.11.0.86
+Pillow==11.3.0

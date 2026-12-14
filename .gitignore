@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+.venv/
+envs/
+/data/
+runs/
+/weights/*
+!/weights/trained/
+/weights/trained/*
+!/weights/trained/yolo26n_p2p3_context.pt
+third_party/
+*.log
+.DS_Store
+/Ultralytics/

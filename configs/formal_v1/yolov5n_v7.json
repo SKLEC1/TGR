@@ -1,0 +1,22 @@
+{
+  "run_id": "formal_yolov5n_v7_s42_v1",
+  "model_id": "yolov5n_v7",
+  "backend": "yolov5_v7",
+  "run_directory": "runs/formal_v1/yolov5n_v7_tiles1280_o20_s42_e150",
+  "weights": "weights/pretrained/yolov5n-v7.0.pt",
+  "view_id": "yolov5n_v7_hl_v1",
+  "data": "data/interim/baseline_views/yolov5n_v7_hl_v1/dataset.yaml",
+  "epochs": 150,
+  "batch": 32,
+  "workers": 4,
+  "seed": 42,
+  "optimizer": "SGD",
+  "lr0": 0.01,
+  "lrf": 0.01,
+  "patience": 30,
+  "minimum_epochs": 60,
+  "original_val_interval": 5,
+  "inference_batch": 8,
+  "mode": "sliced",
+  "project_root": "."
+}

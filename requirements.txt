@@ -1,0 +1,10 @@
+# Install the matching CUDA build of torch/torchvision separately (see README).
+ultralytics==8.4.138
+numpy==2.4.6
+opencv-python==4.11.0.86
+pillow==12.3.0
+pycocotools==2.0.11
+PyYAML>=6.0,<7
+scipy>=1.13
+# Legacy YOLOv5 and RT-DETR require their own pinned environments; do not
+# force these modern dependencies into their legacy environments.

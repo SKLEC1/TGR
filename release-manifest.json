@@ -1,0 +1,385 @@
+{
+  "version": "2026-12-15",
+  "files": [
+    {
+      "path": ".gitignore",
+      "bytes": 179,
+      "sha256": "3d8368ef6eae3f2be27b20f0ab87f25fdbbbc9b75d598aacbb9d683b5754403b"
+    },
+    {
+      "path": "README.md",
+      "bytes": 5144,
+      "sha256": "3545c7203a4dee38319bc530db6b1378238f433ace07b41775ab2e7c5ecec886"
+    },
+    {
+      "path": "README.zh-CN.md",
+      "bytes": 8949,
+      "sha256": "e8cf417e56127fd7a31e3c7f166bc5881801b4a8dc3dbec45fbda1da4b7549ba"
+    },
+    {
+      "path": "checkpoints.json",
+      "bytes": 2505,
+      "sha256": "534d875af4971061807ffc7a43ded5c2617c43593e66a52bcbd43c7b12a30e35"
+    },
+    {
+      "path": "checkpoints/half_box_refiner.pt",
+      "bytes": 55093,
+      "sha256": "1fd062b9aa6bc577138971f0d7140ada48babfa5ed4853a8ab7e9b0f82f9c010"
+    },
+    {
+      "path": "checkpoints/native_box_refiner.pt",
+      "bytes": 55093,
+      "sha256": "32ffbf26ea2eddf600feee03f66413523f7aafb71962188a8dcb476cb20d38c9"
+    },
+    {
+      "path": "configs/formal_v1/fasterrcnn_mobilenet_v3_fpn.json",
+      "bytes": 708,
+      "sha256": "874096383a7e0425ee43f8eaa5b7e390285f8f51bed0708b7778631185c8592c"
+    },
+    {
+      "path": "configs/formal_v1/rtdetr_r18.json",
+      "bytes": 666,
+      "sha256": "ed6d474312fe047e821709e479efb6bc75b04776b6771461346341c9498759ac"
+    },
+    {
+      "path": "configs/formal_v1/yolo11n.json",
+      "bytes": 551,
+      "sha256": "0df9ac160f0604a87a02e6ebbbce72aa6a961b0225faa07ba97887b12e55a540"
+    },
+    {
+      "path": "configs/formal_v1/yolo26n.json",
+      "bytes": 551,
+      "sha256": "4caf416533f5ff24d34404cd95519901ef325621b89f3b1c4bdfece83aac967d"
+    },
+    {
+      "path": "configs/formal_v1/yolo26n_p2.json",
+      "bytes": 619,
+      "sha256": "bb639f8cfe13d6e0849b18db6a2714a2dd88d631861c3c755061aa01e3d50789"
+    },
+    {
+      "path": "configs/formal_v1/yolo26s.json",
+      "bytes": 551,
+      "sha256": "5697f123deb8e69ab07cae87151a784662dfaa6ce4d302f0658ce554ef04b992"
+    },
+    {
+      "path": "configs/formal_v1/yolov5n_v7.json",
+      "bytes": 598,
+      "sha256": "0aa7735a4ece5ac1552fcf53a7996275e6077d1b751a0a26beb6876ebe8cbd43"
+    },
+    {
+      "path": "configs/formal_v1/yolov8n.json",
+      "bytes": 551,
+      "sha256": "306506ab1a006e199c341bea227c4b3adc3be3eb1f47ee49f7d401cd8f3eec36"
+    },
+    {
+      "path": "configs/goal_architecture/p2p3_context_s42_v1.json",
+      "bytes": 709,
+      "sha256": "382470a1d0b6963794175ca4d42b3ed4d69d5668aa3c8ba2910a99e1944bdf8f"
+    },
+    {
+      "path": "configs/goal_architecture/p2p3_p5deleted_s42_v1.json",
+      "bytes": 812,
+      "sha256": "d64cafd4d25bf9a47e43f3040f1d78cfc9381c635ca787528a15ec784064d320"
+    },
+    {
+      "path": "configs/models/rtdetr_r18_cassava.yaml",
+      "bytes": 981,
+      "sha256": "3ee1e3d7bcbcdc14d8e67ac2a4404e01bf807bc2268d0af3a06a23756dce787b"
+    },
+    {
+      "path": "configs/models/rtdetr_r18_formal_v1.yaml",
+      "bytes": 210,
+      "sha256": "82e086dd101728a28ef2804e9a2342e672069a05a601b3b2409084cae0baf6eb"
+    },
+    {
+      "path": "configs/models/yolo26n-p2.yaml",
+      "bytes": 2465,
+      "sha256": "a69ee8f2f5f7ecd4e81e25ad3747afde23498383a471d513960787704fa37fa6"
+    },
+    {
+      "path": "configs/models/yolo26n-p2p3-context.yaml",
+      "bytes": 1138,
+      "sha256": "c5f1b43bac139cab84d904fc5722e4952cf6554b8f8edefbd87cab2be48ca384"
+    },
+    {
+      "path": "configs/models/yolo26n-p2p3-p5deleted.yaml",
+      "bytes": 906,
+      "sha256": "3c251e30f3b4b951404ba246807294315f41d94b0eb8b98906e4d5fef4c091d8"
+    },
+    {
+      "path": "data_split.jsonl",
+      "bytes": 2247210,
+      "sha256": "d6666635ff43a3829bec606c436287d2b26f9a5797c6a9640f2232083557a1db"
+    },
+    {
+      "path": "docs/METHOD.md",
+      "bytes": 2082,
+      "sha256": "1e72455a845bb2d24acd9b698f221e2af7e9ac65492504595d2ba5c8957fb32d"
+    },
+    {
+      "path": "docs/source_map.json",
+      "bytes": 13040,
+      "sha256": "ccdb9e42f6595660fabfa89a732360fe95eaba9df1a5dd395720b8ff50a986f2"
+    },
+    {
+      "path": "licenses/rtdetr-LICENSE.txt",
+      "bytes": 11558,
+      "sha256": "1eb85fc97224598dad1852b5d6483bbcf0aa8608790dcc657a5a2a761ae9c8c6"
+    },
+    {
+      "path": "licenses/ultralytics-LICENSE.txt",
+      "bytes": 35184,
+      "sha256": "e0eedba615d5cd1b986afb6c5b3a4b1ae33713e7e9dc74d19daec5e3221f9d2e"
+    },
+    {
+      "path": "licenses/yolov5-LICENSE.txt",
+      "bytes": 35801,
+      "sha256": "30fe6a9234d8eee5b098e6a261eacc810dd7d7152e4108a6d1f71ba048f42bc9"
+    },
+    {
+      "path": "requirements-rtdetr.txt",
+      "bytes": 198,
+      "sha256": "ed6086785526eece47878d25a68561d3b4fe8c07a4625b7cc9d09f3567ebd6f0"
+    },
+    {
+      "path": "requirements.txt",
+      "bytes": 341,
+      "sha256": "52e2c182efb6a8a3b58b45dbf6d2036a2ef34f4587586a8f528722e691310b78"
+    },
+    {
+      "path": "results/README.md",
+      "bytes": 2167,
+      "sha256": "58fb1e54d7f7262d2b245951d673cf7cc764fba6025103128b800dcbd7f6ea88"
+    },
+    {
+      "path": "results/counts_per_image.csv",
+      "bytes": 210545,
+      "sha256": "0d4df40b8bb051ee678f7e9d97c2bec02310c300adb0007ab53cca65553320bc"
+    },
+    {
+      "path": "results/high_abundance_comparisons.json",
+      "bytes": 7175,
+      "sha256": "34947e750061eecfd4c3fa3db9e1116d66269dc4a8220f8b3dff87148bf668d9"
+    },
+    {
+      "path": "results/high_abundance_matches.csv",
+      "bytes": 54066,
+      "sha256": "70794d5fa2d3996c4e2df7609048d8fcdce260551037f093884674dcda221bb8"
+    },
+    {
+      "path": "results/latency_observations.csv",
+      "bytes": 106667,
+      "sha256": "ea444426aa591cf7237baff9d52dd9c8d66e458398c5e0fccc2484e846d6d856"
+    },
+    {
+      "path": "results/test_by_abundance.csv",
+      "bytes": 3447,
+      "sha256": "6eb3f29baeaed3037489f3d7f788ab9a91a1ad1137cc447687ac7a6596634ccf"
+    },
+    {
+      "path": "results/test_metrics.csv",
+      "bytes": 3021,
+      "sha256": "28e997cb27e51555ae2488616f71d750274453a8465313d519a9c8235ca4a509"
+    },
+    {
+      "path": "results/validation_refinement.csv",
+      "bytes": 257,
+      "sha256": "eaf9c1656da10291f048a5fb931994c83f8494c6e1dd2b2d677d8c4c0f4757fa"
+    },
+    {
+      "path": "results/validation_scales.csv",
+      "bytes": 182,
+      "sha256": "70b12c0455f7b37899e3144daba98bbe22327ce69d508fb74a042ecdcb473ffc"
+    },
+    {
+      "path": "scripts/final_metrics.py",
+      "bytes": 4390,
+      "sha256": "702da218b7a1eadff96dca2c1fda027919c937d53ee908ee8690af6827c54845"
+    },
+    {
+      "path": "scripts/formal_common.py",
+      "bytes": 6936,
+      "sha256": "8a60447d95c10c54be004ba46a56255d7d1e2ab6d2cf89ce25cd421ba69e0062"
+    },
+    {
+      "path": "scripts/formal_execution_mode.py",
+      "bytes": 7205,
+      "sha256": "5277fe047fb7998338ad61dd3655eeb8b5fb1f5816410a33612c56a881ff0ca1"
+    },
+    {
+      "path": "scripts/formal_prediction_geometry.py",
+      "bytes": 5514,
+      "sha256": "93af84552e2a2ddd6d7574b6b595d30eb9600eea7b8d7ef241c55c2579b5844d"
+    },
+    {
+      "path": "scripts/formal_run.py",
+      "bytes": 7720,
+      "sha256": "d0c7e63dbbccdad8f1d42040b8c991eebce70ee7ca654feb2de969eeb0c59b17"
+    },
+    {
+      "path": "scripts/formal_sliced_pipeline.py",
+      "bytes": 6547,
+      "sha256": "d1b9adb920179a4babf1cdec951825f3aae4e551cfa589595930fb1c46e09eef"
+    },
+    {
+      "path": "scripts/formal_torch_state.py",
+      "bytes": 1355,
+      "sha256": "478562e02b4b95eae322695bc04f55d49fc322867fad7dd36f4834e328502bac"
+    },
+    {
+      "path": "scripts/goal_compact_trainer.py",
+      "bytes": 5995,
+      "sha256": "2498e319152a70e95918e7adca5ac16ffe26cd895a8923dec5a1e4a78b4927c5"
+    },
+    {
+      "path": "scripts/goal_compact_transfer.py",
+      "bytes": 670,
+      "sha256": "fb7057582ac631b1f54efa75a0b13c6b0bb44db15ef4a6a6b066716f4f8954b8"
+    },
+    {
+      "path": "scripts/goal_p5_deleted_trainer.py",
+      "bytes": 8432,
+      "sha256": "72c16d32951e050c84cbf7c333997a107fe5131788ab08d03091be2dc1ace8cd"
+    },
+    {
+      "path": "scripts/goal_scale_pruning.py",
+      "bytes": 3549,
+      "sha256": "20a7a7ce52cd99e98a21be0b03abc109b8c59fd040616dfed20eb9e066933230"
+    },
+    {
+      "path": "scripts/local_box_refiner.py",
+      "bytes": 3181,
+      "sha256": "1c42550f95ed1497a47de8410b14593690dadd8c771fbf5b2ebd067bd0577f1c"
+    },
+    {
+      "path": "scripts/measure_matched_latency.py",
+      "bytes": 5221,
+      "sha256": "cf1e123bd0d1013ddec0b9d3554cf82ecda859fcb6b8524ae8ac951bc4aac1b3"
+    },
+    {
+      "path": "scripts/protocol.py",
+      "bytes": 1076,
+      "sha256": "1e76ecfad706b3201b6ee64db663466c24b467d29fb6e6f0fadc83f3af5d334a"
+    },
+    {
+      "path": "scripts/reproduce.py",
+      "bytes": 11005,
+      "sha256": "a042653441712d89169c023ba29bf42807f228bec24ce1940f9a1c2204fe72e9"
+    },
+    {
+      "path": "scripts/train_box_refiner.py",
+      "bytes": 6695,
+      "sha256": "184d3d9fcc696157d3bc2dc28a76ee45498c18e9fa6429d93d21a685cbaca127"
+    },
+    {
+      "path": "scripts/train_fasterrcnn_mobilenet.py",
+      "bytes": 6394,
+      "sha256": "2160be02bb1ddc7fe695f9af2eec4f0c51f481d25ab4306cda008e3547f88fe8"
+    },
+    {
+      "path": "scripts/train_formal_fasterrcnn.py",
+      "bytes": 9033,
+      "sha256": "eb812bc93338a38d1d06404cab059ec66ac30fe5f7ccf1d4c151b5e6ab3339aa"
+    },
+    {
+      "path": "scripts/train_formal_rtdetr.py",
+      "bytes": 8684,
+      "sha256": "4878b09c03a68b4e23131626bf29661c793305833ebefc76c7196b18a934170f"
+    },
+    {
+      "path": "scripts/train_formal_ultralytics.py",
+      "bytes": 9640,
+      "sha256": "c1daac9e07c79b0e1ddb5d90f200a611e7019287526f082b72364cbf677ad98f"
+    },
+    {
+      "path": "scripts/train_formal_yolov5.py",
+      "bytes": 6387,
+      "sha256": "0b337d8fff6f20977e8d1e404aacbcc8fefe0b990899cbbd3b4736155a702f0a"
+    },
+    {
+      "path": "scripts/train_rtdetr_v1.py",
+      "bytes": 2095,
+      "sha256": "31bef8babf465b02a6e57dec9fa682a7279372f11cfb5c5c19dae9d0430b601d"
+    },
+    {
+      "path": "scripts/transfer_utils.py",
+      "bytes": 1087,
+      "sha256": "fd7ed5faa35da527399e2de8160e08a59eabad6f6cf5f8fcf3d755aa2b79f11a"
+    },
+    {
+      "path": "src/compat/yolov5_v7/sitecustomize.py",
+      "bytes": 521,
+      "sha256": "7924711d92fd42005f451db36a19b1db9fe8fa991d434fc15428389a6e6f3c25"
+    },
+    {
+      "path": "src/data/build_image_manifest.py",
+      "bytes": 9966,
+      "sha256": "07e3dd3ae0f3861e2ec18c62479cea42805738885c9ae5edf544473866630de8"
+    },
+    {
+      "path": "src/data/export_tile_coco.py",
+      "bytes": 5330,
+      "sha256": "5dc82fd49ad58d6b85c264e2db5b13a6eb1374a243c8c6a2db7ca56bb74a43e7"
+    },
+    {
+      "path": "src/data/make_split.py",
+      "bytes": 14361,
+      "sha256": "8d70e9f3d4bf81ccbf06edd8394ca5c8fc4ac4ba04ef52eabb8890f69b830db8"
+    },
+    {
+      "path": "src/data/prepare_yolo_tiles.py",
+      "bytes": 15990,
+      "sha256": "5da111280d33bdc7b6fab79fc0fd373870dc87a161f517a535cfd5498ce2ca18"
+    },
+    {
+      "path": "src/evaluation/dense_coco_metrics.py",
+      "bytes": 1062,
+      "sha256": "50e9d56e16cb4ff36cba9d9ea0e2a4ba28c2f6bd4d0ae1392e8d88db73ee75c9"
+    },
+    {
+      "path": "src/evaluation/evaluate_coco_predictions.py",
+      "bytes": 16268,
+      "sha256": "f2f67db05ab4e5ff219c84a9d56222a03a739a03ccbd7977c9c905282bbe0ff3"
+    },
+    {
+      "path": "src/evaluation/export_coco_ground_truth.py",
+      "bytes": 6015,
+      "sha256": "5f3e0e4c72888958feed3851bf6b75b5ee67094ced33a1bc5de5e08154882c67"
+    },
+    {
+      "path": "src/evaluation/predict_ultralytics_original.py",
+      "bytes": 21341,
+      "sha256": "6b95d6494a9630fc63430189c67efd5c7ce02140a8697bdd159e64584ccd29ec"
+    },
+    {
+      "path": "src/evaluation/rtdetr_v1_backend.py",
+      "bytes": 2327,
+      "sha256": "df04150ea315f6c2a7cf2a31faa9360e26df189eba577cefa329cb2aea6e209a"
+    },
+    {
+      "path": "src/evaluation/torchvision_frcnn_backend.py",
+      "bytes": 1343,
+      "sha256": "c217a45cff56636426da1cf761e37f7631b4a975decdd6cc48aa24ee41c1246a"
+    },
+    {
+      "path": "src/evaluation/yolov5_v7_backend.py",
+      "bytes": 2434,
+      "sha256": "2252fb910ef0119954799ca72bc06fd2286849d175511122a9156be740222016"
+    },
+    {
+      "path": "src/models/fasterrcnn_mobilenet.py",
+      "bytes": 2608,
+      "sha256": "fa1bc614e11a596b240aa40041079c1fa3bac7e7fcc52ee6f1f067b9584305d4"
+    },
+    {
+      "path": "tests/test_core.py",
+      "bytes": 2517,
+      "sha256": "cbb4ba26a638ddefca4b46dbe26e3611e3efae74466f7225043e3ec964bdca29"
+    },
+    {
+      "path": "weights/trained/yolo26n_p2p3_context.pt",
+      "bytes": 7057560,
+      "sha256": "e198f73de13b4157995f6d238b6efff9d96bbb38892fd1cb906f2e7c7fbafa1d"
+    }
+  ]
+}

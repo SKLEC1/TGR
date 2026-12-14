@@ -1,0 +1,40 @@
+__include__:
+  - ../../third_party/rtdetr/rtdetr_pytorch/configs/rtdetr/rtdetr_r18vd_6x_coco.yml
+
+output_dir: runs/screening/rtdetr_r18_tiles1280_o20_s42_e30
+num_classes: 1
+remap_mscoco_category: false
+epoches: 30
+use_amp: true
+sync_bn: false
+find_unused_parameters: false
+log_step: 100
+checkpoint_step: 1000
+
+RTDETR:
+  multi_scale: null
+
+PResNet:
+  pretrained: false
+
+RTDETRTransformer:
+  num_queries: 400
+
+RTDETRPostProcessor:
+  num_top_queries: 400
+
+train_dataloader:
+  dataset:
+    img_folder: data/interim/baseline_views/rtdetr_r18_hl_v1/images/train
+    ann_file: data/interim/baseline_views/rtdetr_r18_hl_v1/annotations/instances_train.json
+  batch_size: 4
+  num_workers: 4
+  drop_last: true
+
+val_dataloader:
+  dataset:
+    img_folder: data/interim/baseline_views/rtdetr_r18_hl_v1/images/val
+    ann_file: data/interim/baseline_views/rtdetr_r18_hl_v1/annotations/instances_val.json
+  batch_size: 4
+  num_workers: 4
+  drop_last: false
