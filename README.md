@@ -24,7 +24,7 @@ Field teams count whiteflies on the undersides of cassava leaves to monitor inse
 
 We introduce a two-grid detector with local refinement (TGR) that retains deep backbone features and refines each merged box at the native resolution of the leaf photograph. The detector searches overlapping tiles, and a four-layer convolutional head adjusts each box using a 24 × 24 patch sampled around it.
 
-Before refinement, the two-grid detector and a variant without the deep feature pathway achieved similar precision on heavily infested leaves. Retaining the pathway reduced misses by 24.3%. Across the test set, local refinement at native resolution increased average precision (AP) over intersection-over-union thresholds of 0.50 to 0.95 by 1.03 percentage points. Among the eight detectors evaluated, TGR had the fewest parameters (1.594 million) and ranked second in AP (50.04%), within 0.85 percentage points of the best result. The code, image splits, experimental results and trained TGR weights are available at <https://github.com/SKLEC1/TGR>.
+Before refinement, the two-grid detector and a variant without the deep feature pathway achieved similar precision on heavily infested leaves. Retaining the pathway reduced misses by 24.3%. Across the test set, local refinement at native resolution increased average precision (AP) over intersection-over-union thresholds of 0.50 to 0.95 by 1.03 percentage points. We benchmarked TGR against seven representative detectors from three leading model families. TGR had the fewest parameters (1.594 million) and ranked second in AP (50.04%), just 0.85 percentage points behind YOLO26s. The code, image splits, experimental results and trained TGR weights are available at <https://github.com/SKLEC1/TGR>.
 
 ## Quick start
 
