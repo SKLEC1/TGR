@@ -20,11 +20,11 @@
 
 ## Abstract
 
-Field teams count whiteflies on the undersides of cassava leaves to monitor insects that transmit crop viruses. A high-resolution photograph can capture hundreds of whiteflies, yet resizing it for detection can leave each insect just a few pixels wide. Objects this small pose a fundamental challenge for object detectors.
+Field teams count whiteflies on the undersides of cassava leaves to monitor insects that transmit crop viruses. A high-resolution photograph can capture hundreds of whiteflies, yet resizing it for detection can leave each insect just a few pixels wide. Accurate counts on heavily infested leaves depend on distinguishing neighbouring whiteflies at this scale.
 
 We introduce a two-grid detector with local refinement (TGR) that retains deep backbone features and refines each merged box at the native resolution of the leaf photograph. The detector searches overlapping tiles, and a four-layer convolutional head adjusts each box using a 24 × 24 patch sampled around it.
 
-Before refinement, retaining the deep pathway reduced the number of missed whiteflies on heavily infested leaves by 24.3% at comparable precision. Across the test set, local refinement at native resolution increased average precision (AP) over intersection-over-union thresholds of 0.50 to 0.95 by 1.03 percentage points. Among the eight detectors evaluated, TGR had the fewest parameters (1.594 million) and ranked second in AP (50.04%), within 0.85 percentage points of the best result. The code, image splits, experimental results and trained TGR weights are available at <https://github.com/SKLEC1/TGR>.
+Before refinement, the two-grid detector and a variant without the deep feature pathway achieved similar precision on heavily infested leaves. Retaining the pathway reduced misses by 24.3%. Across the test set, local refinement at native resolution increased average precision (AP) over intersection-over-union thresholds of 0.50 to 0.95 by 1.03 percentage points. Among the eight detectors evaluated, TGR had the fewest parameters (1.594 million) and ranked second in AP (50.04%), within 0.85 percentage points of the best result. The code, image splits, experimental results and trained TGR weights are available at <https://github.com/SKLEC1/TGR>.
 
 ## Quick start
 
